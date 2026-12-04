@@ -21,3 +21,7 @@
 - Perfis de usuário em criação.
 - Domínio: grupo tem acesso ao Azure (Microsoft Entra ID); ainda analisando a abordagem (Entra ID x AD local).
 - NAS: em um primeiro momento, pastas compartilhadas do Windows.
+
+## Atualização NAS (dez/2026)
+- Encontrada máquina substituta para o NAS.
+- Solicitado novo SSD; aguardando chegada.
