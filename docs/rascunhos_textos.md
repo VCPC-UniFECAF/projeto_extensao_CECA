@@ -28,5 +28,4 @@ Modelo de texto:
 ## Divulgação (opções)
 
 - Mensagem no grupo de WhatsApp do CECA com uma foto da equipe e um resumo do que foi feito, sem fotos de crianças.
-- Publicação no LinkedIn dos alunos com o resultado do projeto, citando o CECA somente com autorização.
 - E-mail à coordenação do CECA com o PowerPoint e o link do Drive.
