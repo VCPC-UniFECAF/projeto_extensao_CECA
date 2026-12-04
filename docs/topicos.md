@@ -29,3 +29,4 @@
 ## Escritório do CECA
 - Backup e preparativos feitos.
 - Upgrade para Windows 11 fica para o ano que vem (2027): exige nova ativação de bancos e sistemas, e o CECA não quer esse trabalho em dezembro.
+- Sistema de ponto: não será integrado ao NAS por enquanto (decisão interna do CECA).
