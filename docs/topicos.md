@@ -32,3 +32,6 @@
 - Sistema de ponto: não será integrado ao NAS por enquanto (decisão interna do CECA).
 - Impressoras: configuradas, com comunicação interna entre as máquinas e as impressoras.
 - GPO: não foi aplicada.
+
+## Público do CECA
+- Acolhe crianças e adolescentes em situação de vulnerabilidade: aulas, parquinho, quartos, ensino, alimentação e, conforme o caso, acolhimento com moradia e camas.
