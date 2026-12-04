@@ -23,5 +23,5 @@
 - NAS: em um primeiro momento, pastas compartilhadas do Windows.
 
 ## Atualização NAS (dez/2026)
-- Encontrada máquina substituta para o NAS.
-- Solicitado novo SSD; aguardando chegada.
+- Máquina substituta encontrada para o NAS; está funcionando corretamente.
+- Novo SSD solicitado para uma máquina de aluno (SSD corrompeu após subir o Windows 11 e não foi recuperado); aguardando chegada.
